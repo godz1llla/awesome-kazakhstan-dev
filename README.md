@@ -132,6 +132,7 @@
 - [eGov Open Data (data.egov.kz)](https://data.egov.kz) — портал открытых данных правительства РК.
 - [Бюро национальной статистики (stat.gov.kz)](https://stat.gov.kz) — демография, экономика, рынки.
 - [Национальный банк РК — курсы валют](https://nationalbank.kz) — официальные курсы (XML/API).
+- [AllRates-Today/nbk-exchange-rate](https://github.com/AllRates-Today/nbk-exchange-rate) — клиент для Node.js и TypeScript: официальные курсы Нацбанка РК в JSON через API AllRatesToday (нужен API-ключ).
 - [Kazpost API](https://post.kz) — отслеживание отправлений (по запросу).
 - [2GIS API](https://dev.2gis.ru) — карты, геокодинг, справочник организаций (покрытие КЗ).
 
