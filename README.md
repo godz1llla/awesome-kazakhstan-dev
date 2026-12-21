@@ -82,6 +82,9 @@
 ## 👥 Комьюнити и чаты
 
 - [Astana Hub Community](https://astanahub.com) — крупнейшее IT-сообщество страны.
+- [Coffee&Code Алматы](https://t.me/coffeecode_almaty) — чат IT-специалистов, где договариваются о встречах за кофе.
+- [Coffee&Code Астана](https://t.me/coffeecode_astana) — городской чат для знакомств и встреч с коллегами из IT.
+- [Coffee&Code Караганда](https://t.me/coffeecode_karaganda) — чат местного IT-сообщества для общения и встреч за кофе.
 - [GDG (Google Developer Groups) Almaty / Astana](https://gdg.community.dev) — митапы Google-разработчиков.
 - [GDG Konaev](https://t.me/gdgkonaev) — чат сообщества разработчиков в Конаеве.
 
