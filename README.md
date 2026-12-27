@@ -177,7 +177,7 @@ Open-source инструменты, полезные именно в казах�
 
 ### Карты и геоданные
 
-- [Talentless-Studio/almaty-3d](https://github.com/Talentless-Studio/almaty-3d) — [3D-карта Алматы](https://talentless-studio.github.io/almaty-3d/) в браузере по данным OpenStreetMap: ищет дома по адресу на казахском, русском и английском, понимает прежние названия улиц, выгружает город в Blender; код под MIT.
+- [Talentless-Studio/almaty-3d](https://github.com/Talentless-Studio/almaty-3d) — [3D-карта Алматы](https://almaty.talentless.studio/) в браузере по данным OpenStreetMap: ищет дома по адресу на казахском, русском и английском, понимает прежние названия улиц, выгружает город в Blender; код под MIT.
 
 > 🚧 Раздел растёт. Сделали или знаете такой инструмент? [Добавьте его!](CONTRIBUTING.md)
 
