@@ -149,6 +149,7 @@
 - [IS2AI/ISSAI_SAIDA_Kazakh_ASR](https://github.com/IS2AI/ISSAI_SAIDA_Kazakh_ASR) — крупнейший открытый корпус распознавания речи (KSC2), ~1.2k часов.
 - [IS2AI/KazNERD](https://github.com/IS2AI/KazNERD) — датасет распознавания именованных сущностей (25 классов, 112k предложений).
 - [liaizhan/kazakh-body-wellbeing-lexicon](https://github.com/liaizhan/kazakh-body-wellbeing-lexicon) — параллельный словарь о теле и самочувствии: 83 термина и 1 913 ключевых слов на казахском, русском и английском, CC BY 4.0.
+- [Freedom Speech](https://freedomspeech.kz/ru/) — API распознавания и синтеза речи на казахском, русском и английском, понимает смешанную казахско-русскую речь, совместим с OpenAI SDK ([документация](https://freedomspeech.kz/en/docs/)).
 - [IS2AI (GitHub)](https://github.com/IS2AI) — другие открытые датасеты и модели по казахскому языку.
 
 ## 🛠️ Инструменты и библиотеки
